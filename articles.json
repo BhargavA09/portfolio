@@ -1,5 +1,14 @@
 [
   {
+    "date": "22 Dec 2026",
+    "dek": "Revenue doubled again and the stock still fell. NVDA at $134.93 after $115.8B Q3 revenue: Blackwell, Vera Rubin, AMD and hyperscaler competition, China export risks, and what the cheaper multiple assumes.",
+    "kicker": "INSIGHTS · SEMICONDUCTORS × MARKETS",
+    "readTime": "~6 min read",
+    "slug": "nvidia-the-chip-and-the-stock",
+    "title": "Nvidia: The Chip and the Stock",
+    "url": "articles/nvidia-the-chip-and-the-stock.html"
+  },
+  {
     "date": "2026-10-31",
     "dek": "QuantTrade already had prices, a Monte Carlo engine, and an LLM. What it didn’t have was the company’s own words, filed under oath. On 31 October 2026 I wired in SEC EDGAR — here’s why, what it took, and what it changed.",
     "kicker": "ENGINEERING NOTES · QUANTTRADE",
